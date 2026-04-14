@@ -1,0 +1,6 @@
+{
+	"welcome": "欢迎使用 Next.js",
+	"description": "这是一个基于 Next.js + TypeScript + Tailwind CSS + shadcn/ui 构建的生产级项目框架。",
+	"read_docs": "阅读文档",
+	"test_nav": "测试跳转"
+}
